@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔥 Rahul Bhai 17th Birthday Ultra Pro Max 🔥</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#000;color:#fff;overflow-x:hidden}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:40px;text-align:center}
+h1{font-size:4rem;color:gold;text-shadow:0 0 25px gold}
+h2{font-size:2rem;color:cyan}
+p{max-width:900px;font-size:1.2rem;line-height:1.8}
+.hero{background:radial-gradient(circle,#2b0044,#000)}
+.gallery{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.gallery img{width:260px;height:340px;object-fit:cover;border-radius:20px;box-shadow:0 0 25px gold}
+.final{font-size:5rem;animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+#particles{position:fixed;inset:0;pointer-events:none}
+.dot{position:absolute;width:6px;height:6px;background:gold;border-radius:50%;animation:fall linear infinite}
+@keyframes fall{from{transform:translateY(-50px)}to{transform:translateY(110vh)}}
+</style>
+</head>
+<body>
+
+<audio controls autoplay loop>
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<div id="particles"></div>
+
+<section class="hero">
+<h1>🎂 HAPPY BIRTHDAY 🎂</h1>
+<h2>👑 RAHUL BHAI 👑</h2>
+<p>17 Years Of Greatness • Jio Jug Jug Jiyo Mere Bhai ❤️</p>
+</section>
+
+<section><h1>Page 1</h1><p>Welcome to Rahul Bhai's Royal Birthday Celebration.</p></section>
+<section><h1>Page 2</h1><img src="img1.jpg" width="320"></section>
+<section><h1>Page 3</h1><div class="gallery"><img src="img1.jpg"><img src="img2.jpg"><img src="img3.jpg"></div></section>
+<section><h1>Page 4</h1><p>Loyal • Funny • Smart • Supportive • Legendary</p></section>
+<section><h1>Page 5</h1><p>Dosti ho to Rahul Bhai jaisi.</p></section>
+<section><h1>Page 6</h1><p>Future Success Story Loading... 🚀</p></section>
+<section><h1>Page 7</h1><p>Har memory priceless hai.</p></section>
+<section><h1>Page 8</h1><p>Khush raho, haste raho, jeette raho.</p></section>
+<section><h1>Page 9</h1><p>Never Change. Stay Legendary. 👑</p></section>
+
+<section>
+<div class="final">🎉 HAPPY 17th BIRTHDAY 🎉</div>
+<h1>RAHUL BHAI</h1>
+<p>May all your dreams come true. Jio Jug Jug Jiyo Mere Bhai ❤️🔥🎂🚀</p>
+</section>
+
+<script>
+for(let i=0;i<250;i++){
+ let d=document.createElement('div');
+ d.className='dot';
+ d.style.left=Math.random()*100+'%';
+ d.style.animationDuration=(3+Math.random()*6)+'s';
+ document.getElementById('particles').appendChild(d);
+}
+</script>
+
+</body>
+</html>
